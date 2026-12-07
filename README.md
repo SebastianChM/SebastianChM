@@ -2,8 +2,8 @@
 
 **Ingeniero en Informática (Duoc UC) · Gestión y automatización de procesos · BPMN 2.0 · IA aplicada**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-sebastian--chirino-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sebastian-chirino)
-![Ubicación](https://img.shields.io/badge/Santiago-Chile-4B5563?style=flat-square)
+[![LinkedIn](assets/badges/linkedin.svg)](https://www.linkedin.com/in/sebastian-chirino)
+![Ubicación](assets/badges/ubicacion.svg)
 
 Levanto cómo funciona hoy un proceso, lo modelo en BPMN 2.0 y lo traduzco en requerimientos
 que un equipo de desarrollo puede construir: historias de usuario con criterios de aceptación,
@@ -45,15 +45,15 @@ verificables. Evaluado con 20 preguntas: 20 de 20 resueltas y cobertura de temas
 
 ### Herramientas
 
-![BPMN 2.0](https://img.shields.io/badge/BPMN_2.0-1F2937?style=flat-square)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Power Automate](https://img.shields.io/badge/Power_Automate-0066FF?style=flat-square&logo=powerautomate&logoColor=white)
-![Power Apps](https://img.shields.io/badge/Power_Apps-742774?style=flat-square&logo=powerapps&logoColor=white)
-![SharePoint](https://img.shields.io/badge/SharePoint-0078D4?style=flat-square&logo=microsoftsharepoint&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4B5563?style=flat-square)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django_REST-092E20?style=flat-square&logo=django&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![BPMN 2.0](assets/badges/bpmn.svg)
+![Python](assets/badges/python.svg)
+![Power Automate](assets/badges/power-automate.svg)
+![Power Apps](assets/badges/power-apps.svg)
+![SharePoint](assets/badges/sharepoint.svg)
+![SQL](assets/badges/sql.svg)
+![PostgreSQL](assets/badges/postgresql.svg)
+![Django REST Framework](assets/badges/django-rest.svg)
+![TypeScript](assets/badges/typescript.svg)
+![React](assets/badges/react.svg)
+![OpenAI API](assets/badges/openai.svg)
+![Git](assets/badges/git.svg)
